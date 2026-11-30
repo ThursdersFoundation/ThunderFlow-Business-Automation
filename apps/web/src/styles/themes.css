@@ -1,0 +1,31 @@
+/* Theme layer — dark (default) + light overrides via [data-theme]. */
+
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+  background:
+    radial-gradient(1200px 500px at 85% -10%, var(--bg-grad-1), transparent 60%),
+    radial-gradient(900px 420px at -10% 110%, var(--bg-grad-2), transparent 55%),
+    var(--bg-base);
+  background-attachment: fixed;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+  --bg-base: #f4f6fb;
+  --surface: #ffffff;
+  --surface-raised: #eef1f8;
+  --surface-overlay: rgba(240, 243, 250, 0.85);
+  --border: #d8deed;
+  --border-strong: #b9c3dd;
+  --text-primary: #16203a;
+  --text-secondary: #5b6885;
+  --text-inverse: #ffffff;
+  --shadow-1: 0 2px 12px rgba(30, 41, 80, 0.12);
+  --shadow-glow: 0 0 24px rgba(124, 58, 237, 0.18);
+  background:
+    radial-gradient(1100px 460px at 85% -10%, rgba(124, 58, 237, 0.10), transparent 60%),
+    radial-gradient(900px 400px at -10% 110%, rgba(34, 211, 238, 0.10), transparent 55%),
+    var(--bg-base);
+  background-attachment: fixed;
+}

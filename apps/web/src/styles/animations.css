@@ -1,0 +1,37 @@
+/* Keyframe animations — the thunder in ThunderFlow. */
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slide-up {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes shimmer {
+  from { background-position: 200% 0; }
+  to { background-position: -200% 0; }
+}
+
+/* Lightning flash for the brand bolt. */
+@keyframes flash {
+  0%, 92%, 100% { opacity: 1; filter: drop-shadow(0 0 8px var(--bolt-yellow)); }
+  93% { opacity: 0.35; filter: drop-shadow(0 0 2px var(--bolt-yellow)); }
+  94% { opacity: 1; }
+  95% { opacity: 0.5; }
+  96% { opacity: 1; filter: drop-shadow(0 0 16px var(--bolt-yellow)); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
