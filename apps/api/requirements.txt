@@ -1,0 +1,17 @@
+# ThunderFlow API — runtime dependencies
+fastapi>=0.111,<1.0
+uvicorn[standard]>=0.30
+sqlalchemy>=2.0,<3.0
+pydantic>=2.7
+pydantic-settings>=2.2
+PyJWT>=2.8
+alembic>=1.13
+psycopg2-binary>=2.9          # PostgreSQL driver (production)
+celery>=5.4                   # background workers (requires REDIS_URL)
+redis>=5.0
+httpx>=0.27                   # outbound integrations
+python-dotenv>=1.0
+
+# --- Production extras (install when enabling the integration) -------------
+# boto3>=1.34                  # S3 storage backend
+# respx>=0.21                  # httpx mocking in integration tests
