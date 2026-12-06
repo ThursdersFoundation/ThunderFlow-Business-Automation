@@ -1,0 +1,21 @@
+# ThunderFlow migrations
+
+Alembic migrations for the ThunderFlow API.
+
+## Generate a new migration
+
+```bash
+cd apps/api
+alembic revision --autogenerate -m "describe change"
+```
+
+## Apply / roll back
+
+```bash
+alembic upgrade head        # apply all pending migrations
+alembic downgrade -1        # roll back the latest migration
+alembic current             # show the current revision
+```
+
+The database URL is taken from `DATABASE_URL` (or `.env`) via
+`app.core.config.settings` — see `env.py`.
