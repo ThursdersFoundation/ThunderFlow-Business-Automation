@@ -1,0 +1,16 @@
+{
+  "name": "ThunderFlow",
+  "short_name": "ThunderFlow",
+  "description": "Business automation platform.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0F172A",
+  "theme_color": "#4F46E5",
+  "lang": "en-US",
+  "icons": [
+    { "src": "/icons/favicon-16x16.png", "sizes": "16x16", "type": "image/png" },
+    { "src": "/icons/favicon-32x32.png", "sizes": "32x32", "type": "image/png" },
+    { "src": "/icons/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}

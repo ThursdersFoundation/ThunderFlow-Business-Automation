@@ -1,0 +1,6 @@
+# robots.txt — https://developers.google.com/search/docs/robots/robots_intro
+User-agent: *
+Allow: /
+Disallow: /dashboard
+Disallow: /api/
+Sitemap: https://example.com/sitemap.xml
